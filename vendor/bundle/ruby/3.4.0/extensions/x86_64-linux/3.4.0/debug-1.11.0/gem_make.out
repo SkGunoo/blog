@@ -1,0 +1,19 @@
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+/usr/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-hbhokt sitelibdir\=./.gem.20251204-188672-hbhokt clean
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-hbhokt sitelibdir\=./.gem.20251204-188672-hbhokt
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-hbhokt sitelibdir\=./.gem.20251204-188672-hbhokt install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251204-188672-hbhokt/debug
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-hbhokt sitelibdir\=./.gem.20251204-188672-hbhokt clean

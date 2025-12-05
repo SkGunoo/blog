@@ -1,0 +1,19 @@
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/erb-6.0.0/ext/erb/escape
+/usr/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-dek4l9 sitelibdir\=./.gem.20251204-188672-dek4l9 clean
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-dek4l9 sitelibdir\=./.gem.20251204-188672-dek4l9
+compiling escape.c
+linking shared-object erb/escape.so
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-dek4l9 sitelibdir\=./.gem.20251204-188672-dek4l9 install
+/usr/bin/install -c -m 0755 escape.so ./.gem.20251204-188672-dek4l9/erb
+
+current directory: /home/superuser/Documents/odin_project/odin_rails_blog_project/blog/vendor/bundle/ruby/3.4.0/gems/erb-6.0.0/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20251204-188672-dek4l9 sitelibdir\=./.gem.20251204-188672-dek4l9 clean
