@@ -25,6 +25,16 @@ class ArticlesController < ApplicationController
     @article = Article.find(params[:id])
   end
 
+  def update
+     @article = Article.find(params[:ide])
+
+     if @article.update(article_params)
+       redirect_to @article
+     else
+        render :edit, staus: :unprocessable_entity
+     end
+  end
+
   private
 
     def article_params
