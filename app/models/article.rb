@@ -6,4 +6,6 @@ class Article < ApplicationRecord
   validates :title, presence: true
   # check if body has more than 10 characters
   validates :body, presence: true, length: { minimum: 10 }
+
+  has_many :comments
 end
