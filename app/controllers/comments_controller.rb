@@ -6,6 +6,7 @@ class CommentsController < ApplicationController
     if @comment.save
       redirect_to article_path(@article)
     else
+        flash.now[:alert] = "Comment was too short to post"
        render "articles/show", status: :unprocessable_entity
     end
   end
