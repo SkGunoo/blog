@@ -1,3 +1,4 @@
+<% if comment.persisted? %>
 <p>
   <strong>Commenter:</strong>
   <%= comment.commenter %>
@@ -8,7 +9,8 @@
   <%= comment.body %>
 </p>
 
-<%= link_to "delete", article_comment_path(@article, comment), data: {
-  turbo_method: :delete,
-  turbo_confirm: "Are you sure?"
-}%>  
+  <%= link_to "delete", article_comment_path(@article, comment), data: {
+    turbo_method: :delete,
+    turbo_confirm: "Are you sure?"
+  } %>
+<% end %>
